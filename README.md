@@ -84,7 +84,7 @@ A modern e-commerce application built with **React.js, Context API, Tailwind CSS
 
 A full-stack clinic management application built with **React, Node.js, Express.js, and database integration**.
 
-**Live Demo:** https://drive.google.com/file/d/1LHPqEyTOPvyoC4c6mANjwtdeGkjZKLlj/view
+**Project Demo:** https://drive.google.com/file/d/1LHPqEyTOPvyoC4c6mANjwtdeGkjZKLlj/view
 
 
 ### Nomadica – Travel Website
