@@ -2,7 +2,7 @@
   <br>Hi there! 
   <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30">
   <br>
-  I'm Eslam Fadl, Frontend & Full Stack Developer 💻
+ <h2> I'm Eslam Fadl, Frontend & Full Stack Developer 💻 </h2>
   <br><br>
   <img src="https://b.top4top.io/p_3697lyddv1.gif" width="400" height="384" />
 </div>
@@ -121,7 +121,7 @@ A modern travel website built with **Next.js**, featuring responsive layouts and
 
 ---
 
-##  GitHub Statistics
+## GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eslam1fadl&show_icons=true&theme=tokyonight&hide_border=true)
 
