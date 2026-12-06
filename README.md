@@ -1,6 +1,13 @@
-# 👋 Hi there! I'm Eslam Fadl
+<div align="left" width="50">
+  <br>Hi there! 
+  <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30">
+  <br>
+  I'm Eslam Fadl, Frontend & Full Stack Developer 💻
+  <br><br>
+  <img src="https://b.top4top.io/p_3697lyddv1.gif" width="400" height="384" />
+</div>
 
-### Frontend & Full Stack Developer 💻
+<hr>
 
 I build modern, responsive, and user-friendly web applications using React.js, Next.js, and modern web technologies.
 
