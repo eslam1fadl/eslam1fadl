@@ -2,7 +2,7 @@
   <br>Hi there! 
   <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30">
   <br>
- <h2> I'm Eslam Fadl, Frontend & Full Stack Developer 💻 </h2>
+ <h3> I'm Eslam Fadl, Frontend & Full Stack Developer 💻 </h3>
   <br><br>
   <img src="https://b.top4top.io/p_3697lyddv1.gif" width="400" height="384" />
 </div>
