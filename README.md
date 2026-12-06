@@ -68,6 +68,12 @@ A full-stack e-commerce platform built with **React.js, Tailwind CSS, Express.js
 
 **Live Demo:** https://bs6a.com/
 
+### Dawaya Pharmacy Management System
+
+A complete desktop pharmacy management application featuring inventory management, barcode scanning, sales, suppliers, and reports, built with **Next.js, TypeScript, Tailwind CSS, Node.js, Express.js, and SQLite**.
+
+**Project Demo:** https://drive.google.com/file/d/1GAdUMQVaNTIdfUGWCKlnte8oWiIVEkHy/view
+
 ### E-Commerce Application
 
 A modern e-commerce application built with **React.js, Context API, Tailwind CSS, REST APIs, and authentication**.
@@ -77,6 +83,9 @@ A modern e-commerce application built with **React.js, Context API, Tailwind CSS
 ### Clinic Management System
 
 A full-stack clinic management application built with **React, Node.js, Express.js, and database integration**.
+
+**Live Demo:** https://drive.google.com/file/d/1LHPqEyTOPvyoC4c6mANjwtdeGkjZKLlj/view
+
 
 ### Nomadica – Travel Website
 
